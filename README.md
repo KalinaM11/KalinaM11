@@ -1,5 +1,12 @@
-## Hi there 👋
+## Hi, I'm Kalina! 👋
+My name is Kalina Monova. I am a second-year student at Northeastern University studying Computer Science and Behavioral Neuroscience. I am interested in the intersection of these fields particularly computational biology and bioinformatics, where I hope to leverage my skills to contribute to research and innovative solutions. I am also passionate about software engineering and web development where I can apply my technical and problem-solving skills.
 
+## Featured Project: 
+Break Through Tech
+
+## How to reach me
+kalina.monova@gmail.com
+https://www.linkedin.com/in/kalina-monova/
 <!--
 **KalinaM11/KalinaM11** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
